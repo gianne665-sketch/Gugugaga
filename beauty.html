@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Products | Trisha Stores</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header with Gradient Background -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-icon"><i class="fas fa-shopping-bag"></i></span>
+                        <span>Trisha</span>
+                    </a>
+                </div>
+                <nav>
+                    <ul id="MenuItems">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="categories.html">Shop</a></li>
+                        <li><a href="deals.html">Deals</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-icons">
+                    <a href="#"><i class="fas fa-search"></i></a>
+                    <a href="#"><i class="fas fa-user"></i></a>
+                    <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                    <div class="menu-icon" onclick="toggleMenu()">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <main class="beauty-page">
+        <div class="container">
+            <div class="page-header">
+                <h1>Beauty & Fragrances</h1>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a> / <span>Beauty</span>
+                </div>
+            </div>
+            
+            <div class="products-controls">
+                <div class="category-filters">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="fragrances">Fragrances</button>
+                    <button class="filter-btn" data-category="skincare">Skincare</button>
+                    <button class="filter-btn" data-category="makeup">Makeup</button>
+                    <button class="filter-btn" data-category="haircare">Haircare</button>
+                </div>
+                <div class="brand-filters">
+                    <label>Brand:</label>
+                    <select id="brand-filter">
+                        <option value="all">All Brands</option>
+                        <option value="chanel">Chanel</option>
+                        <option value="dior">Dior</option>
+                        <option value="gucci">Gucci</option>
+                        <option value="estee">Estée Lauder</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="products-grid" id="beauty-products">
+                <!-- Products loaded via JavaScript -->
+            </div>
+            
+            <div class="shopping-cart">
+                <h2>Your Beauty Bag</h2>
+                <div class="cart-items" id="cart-items">
+                    <p class="empty-cart">Your cart is empty</p>
+                </div>
+                <div class="cart-total">
+                    <p>Total: <span id="cart-total">ksh 0.00</span></p>
+                    <button id="checkout-btn" class="btn btn-primary" disabled>Checkout via WhatsApp</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Same footer as index.html -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-icon"><i class="fas fa-shopping-bag"></i></span>
+                            <span>Trisha Stores</span>
+                        </a>
+                    </div>
+                    <p class="footer-about">
+                        Your one-stop shop for quality products at affordable prices. We're committed to providing excellent customer service.
+                    </p>
+                    <div class="payment-methods">
+                        <img src="assets/images/visa.png" alt="Visa">
+                        <img src="assets/images/mastercard.png" alt="Mastercard">
+                        <img src="assets/images/paypal.png" alt="PayPal">
+                        <img src="assets/images/apple-pay.png" alt="Apple Pay">
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#electronics">Electronics</a></li>
+                        <li><a href="#fashion">Fashion</a></li>
+                        <li><a href="#home-living">Home & Living</a></li>
+                        <li><a href="#beauty">Beauty</a></li>
+                        <li><a href="#sale">Sale</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Help</h3>
+                    <ul>
+                        <li><a href="#faq">FAQs</a></li>
+                        <li><a href="#shipping">Shipping</a></li>
+                        <li><a href="#returns">Returns</a></li>
+                        <li><a href="#size-guide">Size Guide</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#press">Press</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Shopping Street, Retail City</li>
+                        <li><i class="fas fa-phone"></i> +1 (234) 567-8900</li>
+                        <li><i class="fas fa-envelope"></i> info@trishastores.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/1234567890?text=Hi%20Trisha%20Stores,%20I%20have%20a%20question%20about%20your%20beauty%20products" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <script src="script.js"></script>
+</body>
+</html>

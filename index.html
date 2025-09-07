@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trisha Stores - Premium Shopping Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <p>✨ Free shipping on orders over $50 | Use code: TRISHA10</p>
+    </div>
+
+    <!-- Header with Gradient Background -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-icon"><i class="fas fa-shopping-bag"></i></span>
+                        <span>Trisha</span>
+                    </a>
+                </div>
+                <nav>
+                    <ul id="MenuItems">
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="categories.html">Shop</a></li>
+                        <li><a href="deals.html">Deals</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-icons">
+                    <a href="#"><i class="fas fa-search"></i></a>
+                    <a href="#"><i class="fas fa-user"></i></a>
+                    <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                    <div class="menu-icon" onclick="toggleMenu()">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Gradient -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Premium Products <br>At Affordable Prices</h1>
+                <p>Discover the latest trends in fashion, electronics, and more</p>
+                <div class="hero-buttons">
+                    <a href="#categories" class="btn btn-primary">Shop Now</a>
+                    <a href="#deals" class="btn btn-secondary">View Deals</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/images/hero-product.png" alt="Featured Product">
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands">
+        <div class="container">
+            <div class="brand-logos">
+                <img src="assets/images/brand1.png" alt="Brand 1">
+                <img src="assets/images/brand2.png" alt="Brand 2">
+                <img src="assets/images/brand3.png" alt="Brand 3">
+                <img src="assets/images/brand4.png" alt="Brand 4">
+                <img src="assets/images/brand5.png" alt="Brand 5">
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section with Cards -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">Shop By Category</h2>
+            <p class="section-subtitle">Browse our wide selection of products</p>
+            
+            <div class="category-grid">
+                <div class="category-card" style="background-color: #e0f2fe;">
+                    <img src="assets/images/electronics-icon.png" alt="Electronics">
+                    <h3>Electronics</h3>
+                    <a href="electronics.html" class="category-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="category-card" style="background-color: #f0f9ff;">
+                    <img src="assets/images/fashion-icon.png" alt="Fashion">
+                    <h3>Fashion</h3>
+                    <a href="fashion.html" class="category-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="category-card" style="background-color: #ecfdf5;">
+                    <img src="assets/images/home-icon.png" alt="Home">
+                    <h3>Home & Living</h3>
+                    <a href="#home-living" class="category-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="category-card" style="background-color: #fef2f2;">
+                    <img src="assets/images/beauty-icon.png" alt="Beauty">
+                    <h3>Beauty</h3>
+                    <a href="beauty.html" class="category-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flash Deals Section -->
+    <section class="flash-deals" id="deals">
+        <div class="container">
+            <div class="deals-header">
+                <h2 class="section-title">Flash Deals</h2>
+                <div class="countdown">
+                    <span>Ends in:</span>
+                    <div class="countdown-timer">
+                        <span id="hours">12</span>h 
+                        <span id="minutes">45</span>m 
+                        <span id="seconds">30</span>s
+                    </div>
+                </div>
+            </div>
+            
+            <div class="deals-grid" id="deals-products">
+                <!-- Products loaded via JavaScript -->
+            </div>
+            
+            <div class="view-all">
+                <a href="#all-deals" class="btn btn-outline">View All Deals</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-subtitle">Our most popular items this week</p>
+            
+            <div class="product-tabs">
+                <button class="tab-btn active" onclick="filterProducts('all')">All</button>
+                <button class="tab-btn" onclick="filterProducts('electronics')">Electronics</button>
+                <button class="tab-btn" onclick="filterProducts('fashion')">Fashion</button>
+                <button class="tab-btn" onclick="filterProducts('home')">Home</button>
+            </div>
+            
+            <div class="products-grid" id="featured-products">
+                <!-- Products loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Section -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="banner-content">
+                <h2>Summer Sale!</h2>
+                <h3>Up to 50% Off</h3>
+                <p>On selected items. Limited time only.</p>
+                <a href="#summer-sale" class="btn btn-white">Shop the Sale</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <p class="section-subtitle">Trusted by thousands of happy shoppers</p>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "I absolutely love shopping at Trisha Stores! The quality of products is amazing and the delivery was super fast."
+                    </p>
+                    <div class="customer">
+                        <img src="assets/images/customer1.jpg" alt="Sarah J.">
+                        <div class="customer-info">
+                            <h4>Sarah J.</h4>
+                            <p>Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Best customer service I've ever experienced. They went above and beyond to make sure I was happy with my purchase."
+                    </p>
+                    <div class="customer">
+                        <img src="assets/images/customer2.jpg" alt="Michael T.">
+                        <div class="customer-info">
+                            <h4>Michael T.</h4>
+                            <p>Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Great selection of products at competitive prices. I shop here regularly and have never been disappointed."
+                    </p>
+                    <div class="customer">
+                        <img src="assets/images/customer3.jpg" alt="Emily R.">
+                        <div class="customer-info">
+                            <h4>Emily R.</h4>
+                            <p>Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Join Our Newsletter</h2>
+                    <p>Subscribe to get updates on special offers and new products</p>
+                </div>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Your email address">
+                    <button class="btn btn-primary">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-icon"><i class="fas fa-shopping-bag"></i></span>
+                            <span>Trisha Stores</span>
+                        </a>
+                    </div>
+                    <p class="footer-about">
+                        Your one-stop shop for quality products at affordable prices. We're committed to providing excellent customer service.
+                    </p>
+                    <div class="payment-methods">
+                        <img src="assets/images/visa.png" alt="Visa">
+                        <img src="assets/images/mastercard.png" alt="Mastercard">
+                        <img src="assets/images/paypal.png" alt="PayPal">
+                        <img src="assets/images/apple-pay.png" alt="Apple Pay">
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#electronics">Electronics</a></li>
+                        <li><a href="#fashion">Fashion</a></li>
+                        <li><a href="#home-living">Home & Living</a></li>
+                        <li><a href="#beauty">Beauty</a></li>
+                        <li><a href="#sale">Sale</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Help</h3>
+                    <ul>
+                        <li><a href="#faq">FAQs</a></li>
+                        <li><a href="#shipping">Shipping</a></li>
+                        <li><a href="#returns">Returns</a></li>
+                        <li><a href="#size-guide">Size Guide</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#press">Press</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Shopping Street, Retail City</li>
+                        <li><i class="fas fa-phone"></i> +1 (234) 567-8900</li>
+                        <li><i class="fas fa-envelope"></i> info@trishastores.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Trisha Stores. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#terms">Terms of Service</a>
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#cookies">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
